@@ -1,0 +1,44 @@
+[
+  {
+    "title": "Vagabond sack",
+    "dynamicUrl": "",
+    "url": "https://picsum.photos/id/1/600/600",
+    "price": "$120",
+    "description": "High quality canvas sack with leather details."
+  },
+  {
+    "title": "Stella sunglasses",
+    "dynamicUrl": "",
+    "url": "https://picsum.photos/id/10/600/600",
+    "price": "$58",
+    "description": "Modern and stylish sunglasses for everyday use."
+  },
+  {
+    "title": "Whitney belt",
+    "dynamicUrl": "",
+    "url": "https://picsum.photos/id/11/600/600",
+    "price": "$35",
+    "description": "Durable leather belt."
+  },
+  {
+    "title": "Garden strand",
+    "dynamicUrl": "",
+    "url": "https://picsum.photos/id/12/600/600",
+    "price": "$98",
+    "description": "Elegant garden strand for your home."
+  },
+  {
+    "title": "Strut earrings",
+    "dynamicUrl": "",
+    "url": "https://picsum.photos/id/13/600/600",
+    "price": "$20",
+    "description": "Stylish earrings to match any outfit."
+  },
+  {
+    "title": "Varsity socks",
+    "dynamicUrl": "",
+    "url": "https://picsum.photos/id/14/600/600",
+    "price": "$12",
+    "description": "Comfortable varsity socks."
+  }
+]

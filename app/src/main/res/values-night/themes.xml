@@ -1,0 +1,28 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme for Night mode. -->
+    <style name="Theme.Shrine" parent="Theme.MaterialComponents.NoActionBar">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/shrine_pink_100</item>
+        <item name="colorPrimaryVariant">@color/shrine_pink_50</item>
+        <item name="colorOnPrimary">@color/shrine_pink_900</item>
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/shrine_pink_900</item>
+        <item name="colorOnSecondary">@color/shrine_pink_100</item>
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
+        <item name="android:windowBackground">@color/shrine_background</item>
+
+        <!-- Material Typography Type Scale -->
+        <item name="textAppearanceHeadline5">@style/TextAppearance.Shrine.Headline5</item>
+        <item name="textAppearanceHeadline6">@style/TextAppearance.Shrine.Headline6</item>
+        <item name="textAppearanceSubtitle1">@style/TextAppearance.Shrine.Subtitle1</item>
+        <item name="textAppearanceSubtitle2">@style/TextAppearance.Shrine.Subtitle2</item>
+        <item name="textAppearanceBody1">@style/TextAppearance.Shrine.Body1</item>
+        <item name="textAppearanceBody2">@style/TextAppearance.Shrine.Body2</item>
+        <item name="textAppearanceButton">@style/TextAppearance.Shrine.Button</item>
+
+        <!-- Material Shapes -->
+        <item name="shapeAppearanceSmallComponent">@style/ShapeAppearance.Shrine.SmallComponent</item>
+        <item name="shapeAppearanceMediumComponent">@style/ShapeAppearance.Shrine.MediumComponent</item>
+    </style>
+</resources>

@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Shrine</string>
+    <string name="featured">Unggulan</string>
+    <string name="apartment">Apartemen</string>
+    <string name="accessories">Aksesoris</string>
+    <string name="shoes">Sepatu</string>
+    <string name="tops">Atasan</string>
+    <string name="bottoms">Bawahan</string>
+    <string name="shrine_logo_description">Logo Shrine</string>
+    <string name="menu_icon_description">Menu</string>
+    <string name="next">Berikutnya</string>
+    <string name="cancel">Batal</string>
+    <string name="username_label">Nama Pengguna</string>
+    <string name="password_label">Kata Sandi</string>
+    <string name="error_password_too_short">Kata sandi minimal 8 karakter</string>
+</resources>

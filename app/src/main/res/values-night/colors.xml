@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="shrine_pink_100">#442C2E</color>
+    <color name="shrine_pink_50">#2D1C1E</color>
+    <color name="shrine_pink_900">#FEDBD0</color>
+    <color name="shrine_surface">#121212</color>
+    <color name="shrine_background">#121212</color>
+</resources>

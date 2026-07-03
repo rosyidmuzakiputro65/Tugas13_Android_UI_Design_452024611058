@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">Shrine</string>
+    <string name="featured">Featured</string>
+    <string name="apartment">Apartment</string>
+    <string name="accessories">Accessories</string>
+    <string name="shoes">Shoes</string>
+    <string name="tops">Tops</string>
+    <string name="bottoms">Bottoms</string>
+    <string name="shrine_logo_description">Shrine Logo</string>
+    <string name="menu_icon_description">Menu</string>
+    <string name="next">Next</string>
+    <string name="cancel">Cancel</string>
+    <string name="username_label">Username</string>
+    <string name="password_label">Password</string>
+    <string name="error_password_too_short">Password must be at least 8 characters</string>
+</resources>

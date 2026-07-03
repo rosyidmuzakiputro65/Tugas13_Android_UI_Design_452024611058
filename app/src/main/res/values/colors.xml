@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="shrine_pink_100">#FDE0DC</color>
+    <color name="shrine_pink_50">#FEDBD0</color>
+    <color name="shrine_pink_900">#442C2E</color>
+    <color name="shrine_error_red">#C5032B</color>
+    <color name="shrine_surface">#FFFFFF</color>
+    <color name="shrine_background">#FFFFFF</color>
+
+    <!-- Base colors for preview/placeholder -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
